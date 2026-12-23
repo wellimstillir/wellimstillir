@@ -1,0 +1,16 @@
+Package: local.classicflow
+Version: 0.2.0
+Architecture: iphoneos-arm
+Maintainer: local
+Installed-Size: 224
+Depends: mobilesubstrate, firmware (>= 7.0), firmware (<< 8.0)
+Filename: debs/ClassicFlow_0.2.0.deb
+Size: 32718
+MD5sum: cbdff978415d77d64376b650911e8975
+SHA1: b77ecff097043d2ca77e2379f103064977dac83c
+SHA256: 2f579db1e04ec346cf60d1a22b85daedbb526fc67ea8e02c69a2dc2e0ce9670e
+Section: Tweaks
+Description: Classic Cover Flow for the iOS 7 Music app
+Author: local
+Name: ClassicFlow
+
