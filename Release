@@ -1,0 +1,18 @@
+Origin: wellimstillir
+Label: wellimstillir
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm
+Components: main
+Description: tweaks for cydia
+Date: Wed, 23 Dec 2026 06:20:36 GMT
+MD5Sum:
+ 1da26429470e23d275b45ccdd01a892a              485 Packages
+ e104ccde7f5fad19d56942866c8ea98b              371 Packages.gz
+SHA1:
+ 0360f4aad0d32ca71de4a04af1557930ade813e2              485 Packages
+ 0297e6a29ae5da20e33f20be3c58b565cd622428              371 Packages.gz
+SHA256:
+ 875d2600b8e8cb62fba7419776e03d054e615c2afec1f934c28a6a41d7accd18              485 Packages
+ 22e2c3faf27e1f497a13831876fbcef4fead58f7beefbdede9b56579e758f9a1              371 Packages.gz
